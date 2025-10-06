@@ -1,5 +1,9 @@
 # HamLink iOS - Software Architecture Documentation
 
+<p align="center">
+  <img src="logo.png" alt="HamLink Logo" width="200"/>
+</p>
+
 ## Executive Summary
 
 HamLink is a professional-grade ham radio VoIP application for iOS implementing the SVXLink protocol. The architecture prioritizes real-time audio performance, resilience, and platform integration while maintaining clean separation of concerns across UI, business logic, audio processing, and network layers.
